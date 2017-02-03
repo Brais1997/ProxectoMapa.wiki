@@ -9,8 +9,10 @@
 2. ## Creación do Proxecto.
 
    1. O primeiro foi instanciar a marca onde se atopa o obxetivo e a área dos círculos 
+
    2. Posteriormente realizouse o engadido dos seguintes botons:
        * Botón de Zoom +
        * Botón de Zoom -
        * Botón de mostrar a ubicación do xogador
-   3.En terceiro lugar co 
+
+   3.En terceiro lugar co me
