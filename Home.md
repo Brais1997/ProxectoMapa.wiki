@@ -21,4 +21,4 @@
      obxetivo e co método "distanceTo" averiguamos a distancia en metros que hay dende o xogador ao obxetivo .
    5.  Por último introducimos que cando o xogador estea a menos de 20 metros do obxetivo que aparecese un circulo o cal
       tes como centro a marca 
-3.## Intercafes empregadas 
+xzdghfjkterwqDEHJKHGFDESWADFGHJ
