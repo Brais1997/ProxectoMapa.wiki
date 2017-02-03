@@ -15,4 +15,4 @@
        * Botón de Zoom -
        * Botón de mostrar a ubicación do xogador
 
-   3.En terceiro lugar co me
+   3. En terceiro lugar co metodo "getLastLocation" 
