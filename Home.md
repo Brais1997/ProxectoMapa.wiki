@@ -15,4 +15,9 @@
        * Botón de Zoom -
        * Botón de mostrar a ubicación do xogador
 
-   3. En terceiro lugar co metodo "getLastLocation" 
+   3. En terceiro lugar co metodo "getLastLocation" recollimos nunha variable de tipo Location a ubicación do xogador
+  
+   4. Neste paso coa variable obtida no apartado anterior , unha variable de tipo Location que conten as coordenadas do   
+     obxetivo e co método "distanceTo" averiguamos a distancia en metros que hay dende o xogador ao obxetivo .
+   5.  Por último introducimos que cando o xogador estea a menos de 20 metros do obxetivo que aparecese un circulo o cal
+      tes como centro a marca 
